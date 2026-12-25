@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pauză de dans – Olesea's Corner</title>
+<meta name="description" content="O fată desenată dansează pe un covor rotund.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23F6C9CF' d='M0 0h17v21L0 27z'/%3E%3Cpath fill='%23E58A9C' d='M17 0h15v27L17 21z'/%3E%3Cpath fill='%23C98A6B' d='M0 27l17-6 15 6v5H0z'/%3E%3Cpath fill='%236B3B2E' d='M16 13h2v12h-2z'/%3E%3Cpath fill='%2396213F' d='M13 5h8l4 9H9z'/%3E%3C/svg%3E">
+<script src="script.js"></script>
+<link rel="stylesheet" href="stil.css">
+<style>
+/* Personajul este un desen, nu un portret. */
+.pagina-dans{--colt:100%}
+.dans{flex:none;overflow:hidden;background:var(--ps);transition:background-color .9s ease}
+.dans h1{margin:0;padding:1.5rem var(--margine) 0;text-align:center;font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.04;font-weight:800;letter-spacing:-.022em;color:var(--nume)}
+.dans svg{display:block;width:100%;height:calc(100svh - 17rem);min-height:24rem;overflow:visible}
+.butoane{position:relative;display:none;justify-content:center;padding:.75rem 1rem 1.25rem;background:var(--po);transition:background-color .9s ease}
+.js .butoane{display:flex}
+.butoane button{font:inherit;font-weight:600;min-height:48px;padding:0 1.25rem;border:0;border-radius:10px;background:var(--eticheta);color:var(--eticheta-text);cursor:pointer}
+.piele{fill:#F3C4A6}.piele-s{stroke:#F3C4A6}.par{fill:#5A382C}.par-s{stroke:#7B5140}.rochie{fill:#FFF8F4}
+.contur{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.umbra-g{fill:#D99F82}.pantof{fill:var(--visin)}.linie{stroke:#3B1A22}
+.fir{stroke:var(--l3);stroke-width:2.5}.bec{fill:var(--ocru)}
+</style>
+</head>
+<body class="pagina-dans">
+<a class="sari" href="#continut">Sari la conținut</a>
+<header class="antet">
+  <a class="semnatura" href="index.html">Olesea's Corner</a>
+  <nav aria-label="Meniu"><a href="index.html#articole">Articole</a><a href="despre.html">Despre mine</a></nav>
+  <button class="lampa" type="button" aria-pressed="false" aria-label="Lampa, lumină de seară">
+    <span class="lampita" aria-hidden="true"><svg viewBox="0 0 28 36" focusable="false"><path class="stalpit" d="M13 15h2v18h-2zM7 33h14v3H7z"/><path class="abajur" d="M8 1h12l7 16H1z"/><path class="abajur2" d="M16 1h4l7 16h-7z"/></svg></span>
+    <span class="et">Lampa <span class="intrerupator" aria-hidden="true"></span></span>
+  </button>
+</header>
+
+<main class="dans" id="continut" tabindex="-1">
+<h1>Pauză de dans</h1>
+<svg viewBox="0 0 600 800" role="img" aria-label="Desen animat: o fată cu păr lung șaten și rochie albă cu buline negre dansează pe un covor rotund">
+  <defs>
+    <pattern id="buline" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="6.5" cy="6.5" r="3.7" fill="#3B1A22"/><circle cx="19.5" cy="19.5" r="3.7" fill="#3B1A22"/>
+    </pattern>
+    <path id="maneca" d="M-10 -24C-40 -24 -48 18 -34 42C-20 54 14 54 25 42C35 12 20 -22 -10 -24Z"/>
+  </defs>
+
+  
+  <path class="po" d="M-3000 610H3600V1800H-3000Z"/>
+  <path class="pl1" d="M-3000 586H3600V610H-3000Z"/><path class="pl0" d="M-3000 582H3600V588H-3000Z"/>
+  <path class="contur fir" d="M-700 60Q-450 170 -200 60Q50 170 300 60Q550 170 800 60Q1050 170 1300 60"/>
+  <g id="becuri"></g>
+  <ellipse class="cv0" cx="300" cy="704" rx="262" ry="66"/><ellipse class="cv1" cx="300" cy="704" rx="238" ry="58"/><ellipse class="cv2" cx="300" cy="704" rx="190" ry="45"/>
+  <ellipse id="umbra" cx="300" cy="708" rx="92" ry="16" fill="#3B1A22" opacity=".2"/>
+
+  
+  <g id="picior1"><path class="contur piele-s" stroke-width="25" d="M277 480L277 684"/><path class="pantof" d="M263 680Q277 694 290 680L292 706Q274 716 250 710Q246 700 263 694Z"/></g>
+  <g id="picior2"><path class="contur piele-s" stroke-width="25" d="M323 480L323 684"/><path class="pantof" d="M337 680Q323 694 310 680L308 706Q326 716 350 710Q354 700 337 694Z"/></g>
+
+  <g id="corp">
+    <g id="bust-spate"><g id="par-spate">
+      <path class="par" d="M300 128C236 126 232 190 234 250C236 320 220 370 226 432C248 448 270 436 300 440C330 436 352 448 374 432C380 370 364 320 366 250C368 190 364 126 300 128Z"/>
+    </g></g>
+    <g id="fusta">
+      <path id="f1" class="rochie" d="M262 400H338C352 450 392 520 400 590Q350 612 300 602Q250 612 200 590C208 520 248 450 262 400Z"/><path id="f2" fill="url(#buline)" d="M262 400H338C352 450 392 520 400 590Q350 612 300 602Q250 612 200 590C208 520 248 450 262 400Z"/>
+      <path id="cute" class="contur" stroke="#E3C9C2" stroke-width="3"/>
+    </g>
+    <g id="bust">
+      <path class="piele" d="M284 235H316V272Q340 280 356 288L340 340H260L244 288Q260 280 284 272Z"/>
+      <path class="umbra-g" d="M284 247Q300 266 316 247V258Q300 274 284 258Z"/>
+      <path class="rochie" d="M250 288L266 312Q286 304 300 320Q314 304 334 312L350 288Q360 340 338 404H262Q240 340 250 288Z"/>
+      <path fill="url(#buline)" d="M250 288L266 312Q286 304 300 320Q314 304 334 312L350 288Q360 340 338 404H262Q240 340 250 288Z"/>
+      <g id="brat1"><path class="contur piele-s" stroke-width="21" d="M250 302V374"/>
+        <g id="ante1"><path class="contur piele-s" stroke-width="18" d="M250 374V434"/><ellipse class="piele" cx="250" cy="446" rx="11" ry="16"/></g>
+        <g transform="translate(252 298)"><use href="#maneca" class="rochie"/><use href="#maneca" fill="url(#buline)"/></g></g>
+      <g id="brat2"><path class="contur piele-s" stroke-width="21" d="M350 302V374"/>
+        <g id="ante2"><path class="contur piele-s" stroke-width="18" d="M350 374V434"/><ellipse class="piele" cx="350" cy="446" rx="11" ry="16"/></g>
+        <g transform="translate(348 298) scale(-1 1)"><use href="#maneca" class="rochie"/><use href="#maneca" fill="url(#buline)"/></g></g>
+      <g id="cap">
+        <ellipse class="piele" cx="300" cy="194" rx="47" ry="56"/>
+        <path class="par" d="M302 134C250 128 238 176 244 236C256 214 252 180 302 146C348 180 344 214 356 236C362 176 350 128 302 134Z"/>
+        <g class="contur linie" stroke-width="3.5"><path d="M271 197Q280 188 289 197M311 197Q320 188 329 197"/><path d="M270 180Q280 174 290 179M310 179Q320 174 330 180" stroke-width="3"/></g>
+        <path class="contur" stroke="#D99F82" stroke-width="3" d="M300 200Q304 210 298 211"/>
+        <ellipse cx="270" cy="212" rx="9" ry="6" fill="#E58A9C" opacity=".55"/><ellipse cx="330" cy="212" rx="9" ry="6" fill="#E58A9C" opacity=".55"/>
+        <path fill="#96213F" d="M283 220Q300 227 317 220Q312 237 300 237Q288 237 283 220Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
+<div class="butoane"><button id="pauza" type="button">Pauză</button></div>
+</main>
+
+<footer class="masa"><a href="index.html#articole">Articole</a><p>Un colț liniștit pentru zile obișnuite, drumuri, mâncare bună și cărți.</p></footer>
+<script>
+(function () {
+  function el(id) { return document.getElementById(id); }
+  function pune(id, t) { el(id).setAttribute('transform', t); }
+  var PI = Math.PI, BATAIE = 560;               /* o bătaie de muzică, în milisecunde */
+
+  /* becurile de pe fir */
+  var b = '';
+  for (var a = 0; a < 4; a++) for (var i = 1; i < 6; i++) {
+    var u = i / 6;
+    b += '<ellipse class="bec" cx="' + (-700 + a * 500 + u * 500) + '" cy="' + (60 + 220 * u * (1 - u) + 9) + '" rx="6" ry="9"/>';
+  }
+  el('becuri').innerHTML = b;
+
+  /* pozițiile brațelor: umăr stâng, cot stâng, umăr drept, cot drept (grade) */
+  var POZE = [[48, -88, -48, 88], [150, 35, -72, -38], [72, 38, -150, -35], [140, 40, -140, -40]];
+
+  function deseneaza(ms) {
+    var t = ms / BATAIE, s = Math.sin(PI * t), lent = Math.sin(PI * t - 0.7);
+    var dx = 22 * s, dy = 6 * Math.cos(2 * PI * t);
+    var sus1 = 16 * Math.max(0, s), sus2 = 16 * Math.max(0, -s);
+    var grade = Math.atan(dx / 225) * 180 / PI;
+    pune('picior1', 'translate(0 ' + -sus1 + ') rotate(' + grade + ' 277 700)');
+    pune('picior2', 'translate(0 ' + -sus2 + ') rotate(' + grade + ' 323 700)');
+    pune('corp', 'translate(' + dx + ' ' + dy + ')');
+    var inclin = 'rotate(' + -5 * s + ' 300 400)';
+    pune('bust', inclin); pune('bust-spate', inclin);
+    pune('cap', 'rotate(' + 8 * s + ' 300 250)');
+    pune('par-spate', 'rotate(' + 7 * lent + ' 300 170)');
+    el('umbra').setAttribute('cx', 300 + dx * 0.6);
+
+    /* fusta se leagănă puțin în urma corpului */
+    var k = -20 * lent, l = 8 * Math.cos(2 * PI * t);
+    var st = 200 + k - l, dr = 400 + k + l, jos = 590;
+    var f = 'M262 400H338C352 450 ' + (dr - 8) + ' 520 ' + dr + ' ' + jos +
+      'Q' + (350 + k) + ' ' + (jos + 22) + ' ' + (300 + k) + ' ' + (jos + 12) +
+      'Q' + (250 + k) + ' ' + (jos + 22) + ' ' + st + ' ' + jos + 'C' + (st + 8) + ' 520 248 450 262 400Z';
+    el('f1').setAttribute('d', f); el('f2').setAttribute('d', f);
+    el('cute').setAttribute('d', 'M284 425Q276 500 ' + (258 + k) + ' 585M316 425Q324 500 ' + (342 + k) + ' 585');
+
+    /* brațele: patru bătăi pentru fiecare poziție, cu trecere lină */
+    var n = Math.floor(t / 4), r = t / 4 - n, m = Math.max(0, (r - 0.65) / 0.35);
+    m = m * m * (3 - 2 * m);
+    var p = POZE[n % 4], q = POZE[(n + 1) % 4];
+    var g = p.map(function (v, j) { return v + (q[j] - v) * m; });
+    pune('brat1', 'rotate(' + (g[0] + 7 * s) + ' 250 302)');
+    pune('ante1', 'rotate(' + (g[1] + 9 * lent) + ' 250 374)');
+    pune('brat2', 'rotate(' + (g[2] + 7 * s) + ' 350 302)');
+    pune('ante2', 'rotate(' + (g[3] + 9 * lent) + ' 350 374)');
+  }
+
+  /* cine a cerut calculatorului mai puțină mișcare vede desenul oprit și îl poate porni */
+  var merge = !matchMedia('(prefers-reduced-motion: reduce)').matches, timp = 2500, ultim = 0;
+  function cadru(acum) {
+    if (!merge) return;
+    if (ultim) timp += Math.min(acum - ultim, 60);
+    ultim = acum; deseneaza(timp); requestAnimationFrame(cadru);
+  }
+  function scrie() { el('pauza').textContent = merge ? 'Pauză' : 'Pornește dansul'; }
+  el('pauza').onclick = function () { merge = !merge; ultim = 0; scrie(); if (merge) requestAnimationFrame(cadru); };
+  scrie(); deseneaza(timp); requestAnimationFrame(cadru);
+})();
+</script>
+</body>
+</html>
