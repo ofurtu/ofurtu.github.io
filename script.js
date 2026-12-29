@@ -80,3 +80,36 @@ document.addEventListener('DOMContentLoaded', function () {
     arataLampa();
   });
 });
+
+/* ---------- Câte vizite are blogul: trimite pagina și de unde a venit cititorul la GoatCounter ----------
+   Cifrele: https://oleseas-corner.goatcounter.com. Merge doar pe blogul publicat, nu și la probe.
+   Ca să nu te numeri pe tine: deschide https://ofurtu.github.io/#fara-mine în browserul tău (încă o dată = te numeri iar). */
+(function () {
+  if (location.hostname !== 'ofurtu.github.io') return;
+  var faraMine = false;
+  try {
+    faraMine = localStorage.getItem('olesea-fara-mine') === 'da';
+    if (location.hash === '#fara-mine') {
+      faraMine = !faraMine;
+      if (faraMine) localStorage.setItem('olesea-fara-mine', 'da');
+      else localStorage.removeItem('olesea-fara-mine');
+      alert(faraMine ? 'Gata: vizitele din acest browser nu se mai numără.' : 'Vizitele din acest browser se numără din nou.');
+    }
+  } catch (e) { /* browserul nu lasă pagina să țină minte: vizita se numără */ }
+  if (faraMine || window !== window.top) return;
+
+  function numara() {
+    if (document.visibilityState !== 'visible') return;
+    document.removeEventListener('visibilitychange', numara);
+    var adresa = 'https://oleseas-corner.goatcounter.com/count?p=' + encodeURIComponent(location.pathname.replace(/index\.html$/, '')) +
+      '&t=' + encodeURIComponent(document.title) +
+      '&r=' + encodeURIComponent(document.referrer) +
+      (navigator.webdriver ? '&b=153' : '') +
+      '&rnd=' + Math.random().toString(36).slice(2, 7);
+    if (!navigator.sendBeacon || !navigator.sendBeacon(adresa)) new Image().src = adresa;
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    document.addEventListener('visibilitychange', numara);
+    numara();
+  });
+})();
